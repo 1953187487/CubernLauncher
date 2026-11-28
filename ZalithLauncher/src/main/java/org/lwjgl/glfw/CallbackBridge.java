@@ -1,7 +1,7 @@
 package org.lwjgl.glfw;
 
-import static com.cubern.launcher.bridge.ZLBridgeStatesKt.CURSOR_DISABLED;
-import static com.cubern.launcher.bridge.ZLBridgeStatesKt.CURSOR_ENABLED;
+import static com.movtery.zalithlauncher.bridge.ZLBridgeStatesKt.CURSOR_DISABLED;
+import static com.movtery.zalithlauncher.bridge.ZLBridgeStatesKt.CURSOR_ENABLED;
 
 import android.content.ClipData;
 import android.content.ClipDescription;
@@ -18,11 +18,11 @@ import androidx.annotation.Nullable;
 
 import com.movtery.inputmap.keycodes.LwjglGlfwKeycode;
 import com.cubern.launcher.BuildKeys;
-import com.cubern.launcher.bridge.CursorShape;
-import com.cubern.launcher.bridge.LoggerBridge;
-import com.cubern.launcher.bridge.NativeLibraryLoader;
-import com.cubern.launcher.bridge.ZLBridgeStates;
-import com.cubern.launcher.bridge.ZLNativeInvoker;
+import com.movtery.zalithlauncher.bridge.CursorShape;
+import com.movtery.zalithlauncher.bridge.LoggerBridge;
+import com.movtery.zalithlauncher.bridge.NativeLibraryLoader;
+import com.movtery.zalithlauncher.bridge.ZLBridgeStates;
+import com.movtery.zalithlauncher.bridge.ZLNativeInvoker;
 import com.cubern.launcher.context.ContextsKt;
 import com.cubern.launcher.game.input.EfficientAndroidLWJGLKeycode;
 import com.cubern.launcher.game.sdl.DirectGamepadEnableHandler;
