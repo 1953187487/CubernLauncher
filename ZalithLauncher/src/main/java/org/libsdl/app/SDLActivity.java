@@ -51,7 +51,7 @@ import androidx.appcompat.app.AlertDialog;
 
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
-import com.cubern.launcher.bridge.ZLNativeInvoker;
+import com.movtery.zalithlauncher.bridge.ZLNativeInvoker;
 import com.cubern.launcher.game.sdl.SdlBridge;
 import com.cubern.launcher.ui.theme.NativeThemeUtilsKt;
 import com.cubern.launcher.utils.logging.Logger;
