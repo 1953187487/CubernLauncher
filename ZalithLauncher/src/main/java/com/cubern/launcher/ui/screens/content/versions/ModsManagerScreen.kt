@@ -157,7 +157,7 @@ import com.cubern.launcher.viewmodel.ErrorViewModel
 import com.cubern.launcher.viewmodel.EventViewModel
 import com.cubern.launcher.feature.modcheck.ModConflictChecker
 import com.cubern.launcher.feature.modcheck.ModConflictDialog
-import com.cubern.launcher.feature.ai.ModTranslateDialog
+import com.cubern.launcher.feature.ai.AiModAssistantDialog
 import com.cubern.launcher.viewmodel.sendKeepScreen
 import com.cubern.launcher.viewmodel.sendToast
 import kotlinx.coroutines.CancellationException
@@ -762,7 +762,7 @@ fun ModsManagerScreen(
                     enabled = viewModel.modsState is LoadingState.None,
                 )
 
-                if (showTranslateDialog) { ModTranslateDialog(onDismiss = { showTranslateDialog = false }) }
+                if (showTranslateDialog) { AiModAssistantDialog(modName = "已下载模组", onDismiss = { showTranslateDialog = false }) }
     if (showConflictDialog) {
                     ModConflictDialog(conflicts = conflicts, onDismiss = { showConflictDialog = false })
                 }
