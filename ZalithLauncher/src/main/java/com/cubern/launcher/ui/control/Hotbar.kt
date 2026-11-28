@@ -70,7 +70,7 @@ import com.movtery.inputmap.keycodes.LwjglGlfwKeycode
 import com.movtery.inputmap.keycodes.SWAP_OFFHAND
 import com.movtery.inputmap.keycodes.SWAP_OFFHAND_VALUE
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.ZLBridgeStates
+import com.movtery.zalithlauncher.bridge.ZLBridgeStates
 import com.cubern.launcher.game.keycodes.mapToKeycode
 import com.cubern.launcher.game.launch.MCOptions
 import com.cubern.launcher.setting.GameUiSettings
