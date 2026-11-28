@@ -103,6 +103,8 @@ fun DownloadModScreen(
                 submitError = submitError
             )
             eventViewModel.sendKeepScreen(false)
+            // 1.0.4: AI 键位匹配提示
+            android.widget.Toast.makeText(context, "模组已安装喵！Cubernai 可分析键位匹配，请到 控制布局 → Cubernai 生成建议喵", android.widget.Toast.LENGTH_LONG).show()
         },
         installedProjects = installedProjects,
         onDependencyClicked = { platform, projectId, classes ->
