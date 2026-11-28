@@ -21,6 +21,6 @@ public final class LoggerBridge {
     }
 
     static {
-        com.cubern.launcher.bridge.NativeLibraryLoader.loadPojavLib();
+        com.movtery.zalithlauncher.bridge.NativeLibraryLoader.loadPojavLib();
     }
 }
