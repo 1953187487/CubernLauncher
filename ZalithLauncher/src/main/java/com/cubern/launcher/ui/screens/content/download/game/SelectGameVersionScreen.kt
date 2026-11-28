@@ -416,6 +416,15 @@ private fun VersionHeader(
                     )
                 }
 
+                // 1.0.4: Rust MC 模式说明
+                if (versionFilter.rustMc) {
+                    androidx.compose.material3.Text(
+                        text = "🦀 Rust 版 Minecraft 模式：下方为 26.3 游戏资源，下载后可用 Horizon 引擎运行 Rust 版 MC。",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = Color(0xFFFF9800)
+                    )
+                }
+
                 //搜索、刷新
                 Row(
                     modifier = Modifier.weight(1f),
