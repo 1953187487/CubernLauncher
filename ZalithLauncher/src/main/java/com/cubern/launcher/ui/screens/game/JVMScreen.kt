@@ -35,8 +35,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.constraintlayout.compose.ConstraintLayout
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.ZLBridge
-import com.cubern.launcher.bridge.ZLNativeInvoker
+import com.movtery.zalithlauncher.bridge.ZLBridge
+import com.movtery.zalithlauncher.bridge.ZLNativeInvoker
 import com.cubern.launcher.game.input.AWTCharSender
 import com.cubern.launcher.game.input.AWTInputEvent
 import com.cubern.launcher.ui.components.TouchableButton
