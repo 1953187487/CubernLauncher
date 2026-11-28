@@ -131,6 +131,7 @@ private data class VersionFilter(
     val snapshot: Boolean = false,
     val aprilFools: Boolean = false,
     val old: Boolean = false,
+    val rustMc: Boolean = false,
     val id: String = ""
 )
 
@@ -342,6 +343,9 @@ private fun List<MinecraftVersion>.filterVersions(
         aprilFools = versionFilter.aprilFools,
         old = versionFilter.old
     )
+}).filter { version ->
+    // 1.0.4: Rust MC 26.3 专用筛选
+    if (versionFilter.rustMc) version.version.id.contains("26.3") else true
 }.filter { version ->
     //Fix：单独过滤版本名称
     val versionId = versionFilter.id
@@ -403,6 +407,13 @@ private fun VersionHeader(
                             onVersionFilterChange(versionFilter.copy(old = versionFilter.old.not()))
                         },
                         text = stringResource(R.string.download_game_type_old)
+                    )
+                    VersionTypeItem(
+                        selected = versionFilter.rustMc,
+                        onClick = {
+                            onVersionFilterChange(versionFilter.copy(rustMc = versionFilter.rustMc.not()))
+                        },
+                        text = "Rust MC 26.3"
                     )
                 }
 
