@@ -52,7 +52,7 @@ import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.TextUnitType
 import androidx.compose.ui.unit.dp
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.LoggerBridge
+import com.movtery.zalithlauncher.bridge.LoggerBridge
 import com.cubern.launcher.setting.GameSettings
 import com.cubern.launcher.ui.screens.game.elements.log_parser.LogHighlighter
 import kotlinx.coroutines.CancellationException
