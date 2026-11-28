@@ -27,8 +27,8 @@ import android.os.IBinder
 import androidx.compose.ui.unit.IntSize
 import androidx.core.app.NotificationCompat
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.LoggerBridge
-import com.cubern.launcher.bridge.NativeLibraryLoader
+import com.movtery.zalithlauncher.bridge.LoggerBridge
+import com.movtery.zalithlauncher.bridge.NativeLibraryLoader
 import com.cubern.launcher.game.launch.JvmLaunchInfo
 import com.cubern.launcher.game.launch.JvmLauncher
 import com.cubern.launcher.game.launch.Launcher
