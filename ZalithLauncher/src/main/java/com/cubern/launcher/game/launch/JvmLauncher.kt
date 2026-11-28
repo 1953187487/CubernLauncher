@@ -24,7 +24,7 @@ import android.net.Uri
 import androidx.compose.ui.unit.IntSize
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.LoggerBridge
+import com.movtery.zalithlauncher.bridge.LoggerBridge
 import com.cubern.launcher.game.multirt.Runtime
 import com.cubern.launcher.game.multirt.RuntimesManager
 import com.cubern.launcher.game.path.GamePathManager
