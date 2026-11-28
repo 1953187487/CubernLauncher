@@ -19,6 +19,7 @@
 package com.cubern.launcher.ui.screens.main.control_editor
 
 import android.widget.Toast
+import com.cubern.launcher.feature.ai.CubernaiDialog
 import androidx.compose.ui.platform.LocalContext
 
 import androidx.compose.foundation.layout.Arrangement
@@ -351,4 +352,6 @@ private fun ActionButton(
             )
         }
     }
+    if (showCubernai.value) { CubernaiDialog(onDismiss = { showCubernai.value = false }) }
+
 }
