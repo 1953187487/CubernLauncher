@@ -162,7 +162,7 @@ fun AboutInfoScreen(
                             title = stringResource(R.string.about_launcher_author_movtery_title),
                             text = "Zalith Launcher 原作者，Cubern 基于其作品二改，特此致谢",
                             button = {
-                                Button(onClick = { openLink(URL_SUPPORT) }) {
+                                Button(onClick = { openLink("https://afdian.com/a/MovTery") }) {
                                     Text(text = stringResource(R.string.about_sponsor))
                                 }
                             }
