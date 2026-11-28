@@ -28,7 +28,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.unit.IntRect
 import androidx.compose.ui.unit.IntSize
 import com.movtery.inputmap.keycodes.LwjglGlfwKeycode
-import com.cubern.launcher.bridge.ZLBridge
+import com.movtery.zalithlauncher.bridge.ZLBridge
 import com.cubern.launcher.game.control.ControlManager
 import com.cubern.launcher.game.input.EfficientAndroidLWJGLKeycode
 import com.cubern.launcher.game.input.LWJGLCharSender
