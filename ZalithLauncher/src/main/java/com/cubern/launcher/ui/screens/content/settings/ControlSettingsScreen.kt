@@ -46,7 +46,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.CursorShape
+import com.movtery.zalithlauncher.bridge.CursorShape
 import com.cubern.launcher.context.copyLocalFile
 import com.cubern.launcher.contract.MediaPickerContract
 import com.cubern.launcher.coroutine.Task
