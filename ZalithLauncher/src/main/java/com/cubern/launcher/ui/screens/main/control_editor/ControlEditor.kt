@@ -87,6 +87,7 @@ fun BoxWithConstraintsScope.ControlEditor(
     menuExit: () -> Unit
 ) {
     val context = LocalContext.current
+    val showCubernai = remember { mutableStateOf(false) }
 
     val guides = rememberAppGuides()
     GuideHost(
