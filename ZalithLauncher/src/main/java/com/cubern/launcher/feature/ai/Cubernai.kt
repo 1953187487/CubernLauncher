@@ -65,13 +65,11 @@ object Cubernai {
 
     /** 翻译模组介绍（保留 Mod ID / 专有名词） */
     suspend fun translateModDescription(text: String): Result<String> =
-        chat("将以下 Minecraft 模组介绍翻译成中文，保留 Mod ID 和专有名词，只返回译文：
-" + text, 1000)
+        chat("将以下 Minecraft 模组介绍翻译成中文，保留 Mod ID 和专有名词，只返回译文：" + text, 1000)
 
     /** 翻译整合包（保留配置项名称） */
     suspend fun translateModpack(text: String): Result<String> =
-        chat("将以下 Minecraft 整合包文本翻译成中文，保留配置项名称，只返回译文：
-" + text, 1500)
+        chat("将以下 Minecraft 整合包文本翻译成中文，保留配置项名称，只返回译文：" + text, 1500)
 
     /** 通用翻译 */
     suspend fun translate(text: String): Result<String> = translateModDescription(text)
