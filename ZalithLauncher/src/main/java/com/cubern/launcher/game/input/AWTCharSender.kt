@@ -20,7 +20,7 @@ package com.cubern.launcher.game.input
 
 import android.view.KeyEvent
 import android.view.MotionEvent
-import com.cubern.launcher.bridge.ZLBridge
+import com.movtery.zalithlauncher.bridge.ZLBridge
 
 object AWTCharSender : CharacterSenderStrategy {
     override fun sendChar(character: Char) {
