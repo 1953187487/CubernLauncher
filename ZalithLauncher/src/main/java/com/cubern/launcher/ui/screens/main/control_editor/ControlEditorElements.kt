@@ -66,8 +66,8 @@ import com.movtery.layer_controller.data.VisibilityType
 import com.movtery.layer_controller.observable.ObservableControlLayer
 import com.movtery.layer_controller.utils.snap.SnapMode
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.CURSOR_DISABLED
-import com.cubern.launcher.bridge.CURSOR_ENABLED
+import com.movtery.zalithlauncher.bridge.CURSOR_DISABLED
+import com.movtery.zalithlauncher.bridge.CURSOR_ENABLED
 import com.cubern.launcher.setting.GameUiSettings
 import com.cubern.launcher.ui.components.DualMenuSubscreen
 import com.cubern.launcher.ui.components.FloatingBall
