@@ -26,9 +26,9 @@ import android.util.ArrayMap
 import androidx.annotation.CallSuper
 import androidx.compose.ui.unit.IntSize
 import com.cubern.launcher.BuildKeys
-import com.cubern.launcher.bridge.LoggerBridge
-import com.cubern.launcher.bridge.ZLBridge
-import com.cubern.launcher.bridge.ZLNativeInvoker
+import com.movtery.zalithlauncher.bridge.LoggerBridge
+import com.movtery.zalithlauncher.bridge.ZLBridge
+import com.movtery.zalithlauncher.bridge.ZLNativeInvoker
 import com.cubern.launcher.components.Components
 import com.cubern.launcher.components.InstallableItem
 import com.cubern.launcher.components.UnpackComponentsTask
