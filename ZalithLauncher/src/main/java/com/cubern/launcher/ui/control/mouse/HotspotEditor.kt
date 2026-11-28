@@ -58,7 +58,7 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.DialogProperties
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.CursorShape
+import com.movtery.zalithlauncher.bridge.CursorShape
 import com.cubern.launcher.setting.unit.ParcelableSettingUnit
 import com.cubern.launcher.ui.components.AppDialog
 import com.cubern.launcher.ui.components.rememberDialogMaxHeight
