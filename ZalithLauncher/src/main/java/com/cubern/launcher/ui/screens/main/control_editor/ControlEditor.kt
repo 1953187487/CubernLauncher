@@ -319,10 +319,10 @@ fun BoxWithConstraintsScope.ControlEditor(
 
         //全部对话框
         EditorDialogHost(viewModel)
+    if (showCubernai.value) { CubernaiDialog(onDismiss = { showCubernai.value = false }) }
     }
 }
 
-    if (showCubernai.value) { CubernaiDialog(onDismiss = { showCubernai.value = false }) }
 @Composable
 private fun ActionButton(
     painter: Painter,
