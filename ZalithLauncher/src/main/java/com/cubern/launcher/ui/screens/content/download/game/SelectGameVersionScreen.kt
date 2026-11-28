@@ -343,7 +343,7 @@ private fun List<MinecraftVersion>.filterVersions(
         aprilFools = versionFilter.aprilFools,
         old = versionFilter.old
     )
-}).filter { version ->
+}.filter { version ->
     // 1.0.4: Rust MC 26.3 专用筛选
     if (versionFilter.rustMc) version.version.id.contains("26.3") else true
 }.filter { version ->
