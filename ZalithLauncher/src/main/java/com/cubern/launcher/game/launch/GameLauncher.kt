@@ -27,9 +27,9 @@ import androidx.compose.ui.unit.IntSize
 import com.cubern.launcher.BuildConfig
 import com.cubern.launcher.R
 import com.cubern.launcher.ZLApplication
-import com.cubern.launcher.bridge.LoggerBridge.appendInfo
-import com.cubern.launcher.bridge.LoggerBridge.appendTitle
-import com.cubern.launcher.bridge.ZLBridge
+import com.movtery.zalithlauncher.bridge.LoggerBridge.appendInfo
+import com.movtery.zalithlauncher.bridge.LoggerBridge.appendTitle
+import com.movtery.zalithlauncher.bridge.ZLBridge
 import com.cubern.launcher.context.readAssetFile
 import com.cubern.launcher.game.account.Account
 import com.cubern.launcher.game.account.AccountType
