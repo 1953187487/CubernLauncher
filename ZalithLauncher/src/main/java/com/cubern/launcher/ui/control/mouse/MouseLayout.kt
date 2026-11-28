@@ -44,8 +44,8 @@ import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.CursorShape
-import com.cubern.launcher.bridge.ZLBridgeStates
+import com.movtery.zalithlauncher.bridge.CursorShape
+import com.movtery.zalithlauncher.bridge.ZLBridgeStates
 import com.cubern.launcher.path.PathManager
 import com.cubern.launcher.setting.ControlSettings
 import com.cubern.launcher.setting.enums.MouseControlMode
