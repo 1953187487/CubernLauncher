@@ -322,6 +322,7 @@ fun BoxWithConstraintsScope.ControlEditor(
     }
 }
 
+    if (showCubernai.value) { CubernaiDialog(onDismiss = { showCubernai.value = false }) }
 @Composable
 private fun ActionButton(
     painter: Painter,
@@ -355,6 +356,5 @@ private fun ActionButton(
             )
         }
     }
-    if (showCubernai.value) { CubernaiDialog(onDismiss = { showCubernai.value = false }) }
 
 }
