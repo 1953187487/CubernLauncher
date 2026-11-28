@@ -337,15 +337,14 @@ private fun SelectGameVersionContent(
 private fun List<MinecraftVersion>.filterVersions(
     versionFilter: VersionFilter
 ) = this.filter { version ->
-    version.isType(
+    // 1.0.4: Rust MC 模式下直接筛 26.3，绕过类型过滤
+    if (versionFilter.rustMc) version.version.id.contains("26.3")
+    else version.isType(
         release = versionFilter.release,
         snapshot = versionFilter.snapshot,
         aprilFools = versionFilter.aprilFools,
         old = versionFilter.old
     )
-}.filter { version ->
-    // 1.0.4: Rust MC 26.3 专用筛选
-    if (versionFilter.rustMc) version.version.id.contains("26.3") else true
 }.filter { version ->
     //Fix：单独过滤版本名称
     val versionId = versionFilter.id
