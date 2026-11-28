@@ -53,6 +53,7 @@ import androidx.compose.ui.graphics.Color
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.ui.platform.LocalContext
+import com.cubern.launcher.feature.ai.CubernaiDialog
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
@@ -222,6 +223,7 @@ private fun GameActionContent(
     contentColor: Color = onCardColor(),
 ) {
     val context = LocalContext.current
+    var showCubernai by remember { mutableStateOf(false) }
     val listState = rememberLazyListState()
     LazyColumn(
         modifier = modifier.lazyScrollWithBar(listState),
@@ -273,6 +275,17 @@ private fun GameActionContent(
                     modifier = Modifier.fillMaxWidth(),
                     text = "服务器",
                     onClick = { onShowToast(androidText("服务器：mc.hypixel.net / play.cubecraft.net / hub.mc-world.net"), 0) },
+                    color = color,
+                    contentColor = contentColor,
+                )
+            }
+
+            // 1.0.5 Cubernai AI 助手（游戏菜单内）
+            item {
+                MenuTextButton(
+                    modifier = Modifier.fillMaxWidth(),
+                    text = "Cubernai AI",
+                    onClick = { showCubernai = true },
                     color = color,
                     contentColor = contentColor,
                 )
@@ -1188,4 +1201,5 @@ private fun ControlGyroscope(
             )
         }
     }
+    if (showCubernai) { CubernaiDialog(onDismiss = { showCubernai = false }) }
 }
