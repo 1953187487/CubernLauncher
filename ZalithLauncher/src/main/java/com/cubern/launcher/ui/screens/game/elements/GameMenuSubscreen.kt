@@ -297,7 +297,11 @@ private fun GameActionContent(
                     modifier = Modifier.fillMaxWidth(),
                     text = "Rust MC 26.3",
                     onClick = {
-                        onShowToast(androidText("Rust 版 Minecraft：请在启动器主页 → 下载页 → Rust MC 中下载真正的游戏版本喵"), 0)
+                        try {
+                            val intent = context.packageManager.getLaunchIntentForPackage("com.goydevv.horizon")
+                            if (intent != null) context.startActivity(intent)
+                            else onShowToast(androidText("未安装 Horizon Android，请先安装 Rust MC 运行器喵"), 0)
+                        } catch (_: Exception) { onShowToast(androidText("启动 Rust MC 失败喵"), 0) }
                     },
                     color = color,
                     contentColor = contentColor,
