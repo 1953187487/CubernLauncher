@@ -93,11 +93,11 @@ import com.jakewharton.processphoenix.ProcessPhoenix
 import com.movtery.inputmap.keycodes.LwjglGlfwKeycode
 import com.cubern.launcher.BuildKeys
 import com.cubern.launcher.R
-import com.cubern.launcher.bridge.CURSOR_DISABLED
-import com.cubern.launcher.bridge.FliteTts
-import com.cubern.launcher.bridge.LoggerBridge
-import com.cubern.launcher.bridge.ZLBridge
-import com.cubern.launcher.bridge.ZLBridgeStates
+import com.movtery.zalithlauncher.bridge.CURSOR_DISABLED
+import com.movtery.zalithlauncher.bridge.FliteTts
+import com.movtery.zalithlauncher.bridge.LoggerBridge
+import com.movtery.zalithlauncher.bridge.ZLBridge
+import com.movtery.zalithlauncher.bridge.ZLBridgeStates
 import com.cubern.launcher.game.account.Account
 import com.cubern.launcher.game.input.AWTCharSender
 import com.cubern.launcher.game.input.CharacterSenderStrategy
