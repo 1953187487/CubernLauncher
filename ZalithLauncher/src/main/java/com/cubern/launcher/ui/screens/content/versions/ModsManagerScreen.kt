@@ -157,6 +157,7 @@ import com.cubern.launcher.viewmodel.ErrorViewModel
 import com.cubern.launcher.viewmodel.EventViewModel
 import com.cubern.launcher.feature.modcheck.ModConflictChecker
 import com.cubern.launcher.feature.modcheck.ModConflictDialog
+import com.cubern.launcher.feature.ai.ModTranslateDialog
 import com.cubern.launcher.viewmodel.sendKeepScreen
 import com.cubern.launcher.viewmodel.sendToast
 import kotlinx.coroutines.CancellationException
@@ -597,6 +598,7 @@ fun ModsManagerScreen(
     val context = LocalContext.current
     var showConflictDialog by remember { mutableStateOf(false) }
     var conflicts by remember { mutableStateOf<List<ModConflictChecker.Conflict>>(emptyList()) }
+    var showTranslateDialog by remember { mutableStateOf(false) }
 
     if (!version.isValid()) {
         backToMainScreen()
@@ -750,6 +752,7 @@ fun ModsManagerScreen(
                         viewModel.clearSelected()
                     },
                     swapToDownload = swapToDownload,
+                    onTranslateMods = { showTranslateDialog = true },
                     onCheckConflicts = {
                         conflicts = with(kotlinx.coroutines.Dispatchers.IO) { ModConflictChecker.check(modsDir) }
                         showConflictDialog = true
@@ -759,7 +762,8 @@ fun ModsManagerScreen(
                     enabled = viewModel.modsState is LoadingState.None,
                 )
 
-                if (showConflictDialog) {
+                if (showTranslateDialog) { ModTranslateDialog(onDismiss = { showTranslateDialog = false }) }
+    if (showConflictDialog) {
                     ModConflictDialog(conflicts = conflicts, onDismiss = { showConflictDialog = false })
                 }
 
@@ -859,6 +863,7 @@ private fun ModsActionsHeader(
     onSelectAll: () -> Unit,
     onClearModsSelected: () -> Unit,
     swapToDownload: () -> Unit,
+    onTranslateMods: () -> Unit,
     onCheckConflicts: () -> Unit,
     refresh: () -> Unit,
     submitError: (ErrorViewModel.ThrowableMessage) -> Unit = {},
@@ -951,6 +956,9 @@ private fun ModsActionsHeader(
                     )
                 }
 
+                IconButton(onClick = onTranslateMods, enabled = enabled) {
+                        Icon(painter = painterResource(R.drawable.ic_translate), contentDescription = "AI翻译喵")
+                    }
                 IconButton(onClick = onCheckConflicts, enabled = enabled) {
                     Icon(
                         painter = painterResource(R.drawable.ic_list_alt_check_outlined),
