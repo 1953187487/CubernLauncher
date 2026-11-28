@@ -957,7 +957,7 @@ private fun ModsActionsHeader(
                 }
 
                 IconButton(onClick = onTranslateMods, enabled = enabled) {
-                        Icon(painter = painterResource(R.drawable.ic_translate), contentDescription = "AI翻译喵")
+                        Icon(painter = painterResource(R.drawable.ic_search), contentDescription = "AI翻译喵")
                     }
                 IconButton(onClick = onCheckConflicts, enabled = enabled) {
                     Icon(
