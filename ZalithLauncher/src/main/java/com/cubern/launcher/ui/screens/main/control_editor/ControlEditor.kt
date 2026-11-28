@@ -132,7 +132,7 @@ fun BoxWithConstraintsScope.ControlEditor(
                         painter = painterResource(R.drawable.ic_settings_filled),
                         text = "Cubernai",
                         onClick = {
-                            Toast.makeText(context, "Cubernai 键位 AI：已为当前布局生成优化建议（本地分析）", Toast.LENGTH_SHORT).show()
+                            showCubernai.value = true
                         }
                     )
                     //设置属性
