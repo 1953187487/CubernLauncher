@@ -17,6 +17,7 @@
  */
 
 package com.cubern.launcher.ui.screens.main.control_editor
+import androidx.compose.foundation.layout.fillMaxWidth
 
 import android.widget.Toast
 import com.cubern.launcher.feature.ai.CubernaiDialog
