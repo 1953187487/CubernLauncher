@@ -21,7 +21,7 @@ package com.cubern.launcher.game.launch
 import androidx.collection.ArrayMap
 import com.cubern.launcher.BuildConfig
 import com.cubern.launcher.BuildKeys
-import com.cubern.launcher.bridge.LoggerBridge
+import com.movtery.zalithlauncher.bridge.LoggerBridge
 import com.cubern.launcher.game.account.Account
 import com.cubern.launcher.game.account.getPassportServerId
 import com.cubern.launcher.game.account.isAuthServerAccount
