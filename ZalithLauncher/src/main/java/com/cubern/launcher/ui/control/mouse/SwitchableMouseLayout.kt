@@ -33,9 +33,9 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.cubern.launcher.bridge.CURSOR_DISABLED
-import com.cubern.launcher.bridge.CURSOR_ENABLED
-import com.cubern.launcher.bridge.ZLBridgeStates
+import com.movtery.zalithlauncher.bridge.CURSOR_DISABLED
+import com.movtery.zalithlauncher.bridge.CURSOR_ENABLED
+import com.movtery.zalithlauncher.bridge.ZLBridgeStates
 import com.cubern.launcher.setting.ControlSettings
 import com.cubern.launcher.setting.enums.MouseControlMode
 import com.cubern.launcher.setting.enums.MouseTouchBlockMode
