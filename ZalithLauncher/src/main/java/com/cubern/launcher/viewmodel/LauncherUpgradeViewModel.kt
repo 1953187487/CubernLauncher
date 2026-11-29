@@ -82,7 +82,7 @@ sealed interface LauncherUpgradeOperation {
  */
 private const val LATEST_VERSION = "latest_version_md.json"
 private const val LATEST_API_URL = "$URL_PROJECT_INFO/$LATEST_VERSION"
-private const val LATEST_API_CHINESE_URL = "https://raw.githubusercontent.com/1953187487/CubernLauncher/main/$LATEST_VERSION?t=${System.currentTimeMillis()}"
+private const val LATEST_API_CHINESE_BASE = "https://raw.githubusercontent.com/1953187487/CubernLauncher/main/$LATEST_VERSION?t="
 
 /**
  * 用于记录启动器更新 ViewModel
@@ -205,7 +205,7 @@ class LauncherUpgradeViewModel: ViewModel() {
                         Logger.info(TAG, "Check for updates in the Chinese region.")
                         //在中国地区，可能因为无法访问 Github API 导致获取更新信息失败
                         withRetry(logTag = "LauncherUpgrade_Chinese", maxRetries = 2) {
-                            GLOBAL_CLIENT.get(LATEST_API_CHINESE_URL).safeBodyAsJson<RemoteData>()
+                            GLOBAL_CLIENT.get(LATEST_API_CHINESE_BASE + System.currentTimeMillis()).safeBodyAsJson<RemoteData>()
                         }
                     }.getOrElse { e ->
                         Logger.warning(TAG, "Failed to check for launcher upgrade!", e)
