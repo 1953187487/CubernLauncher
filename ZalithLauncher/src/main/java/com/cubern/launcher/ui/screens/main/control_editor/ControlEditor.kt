@@ -115,15 +115,6 @@ fun BoxWithConstraintsScope.ControlEditor(
         val density = LocalDensity.current
         val screenSize = rememberBoxSize()
 
-        // 1.0.4 常驻 AI 入口（始终可见，不依赖选中控件）
-        androidx.compose.foundation.layout.Row(
-            modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp),
-            horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(8.dp)
-        ) {
-            androidx.compose.material3.Button(onClick = { showCubernai.value = true }) {
-                androidx.compose.material3.Text("🤖 Cubernai AI 键位助手")
-            }
-        }
         if (viewModel.isPreviewMode) {
             PreviewControlBox(
                 modifier = Modifier.fillMaxSize(),
@@ -188,6 +179,7 @@ fun BoxWithConstraintsScope.ControlEditor(
 
         EditorMenu(
             state = viewModel.editorMenu,
+            onCubernai = { showCubernai.value = true },
             closeScreen = { viewModel.editorMenu = MenuState.HIDE },
             layers = layers,
             onReorder = { from, to ->
