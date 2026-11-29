@@ -189,7 +189,9 @@ fun EditorMenu(
     onPreviewHideLayerChanged: (HideLayerWhen) -> Unit,
     onSave: () -> Unit,
     saveAndExit: () -> Unit,
-    onExit: () -> Unit
+    onExit: () -> Unit,
+    onCubernai: () -> Unit,
+    onCubernai: () -> Unit = {}
 ) {
     DualMenuSubscreen(
         state = state,
@@ -574,6 +576,17 @@ private fun EditorMenuContent(
                     .fillMaxWidth(),
                 text = stringResource(R.string.generic_save),
                 onClick = onSave,
+                color = color,
+                contentColor = contentColor,
+            )
+        }
+
+        // 1.0.5 Cubernai AI 键位助手
+        item(key = "cubernai_ai") {
+            MenuTextButton(
+                modifier = Modifier.fillMaxWidth(),
+                text = "Cubernai AI 键位助手",
+                onClick = onCubernai,
                 color = color,
                 contentColor = contentColor,
             )
