@@ -191,7 +191,6 @@ fun EditorMenu(
     saveAndExit: () -> Unit,
     onExit: () -> Unit,
     onCubernai: () -> Unit,
-    onCubernai: () -> Unit = {}
 ) {
     DualMenuSubscreen(
         state = state,
@@ -221,7 +220,8 @@ fun EditorMenu(
                 onPreviewHideLayerChanged = onPreviewHideLayerChanged,
                 onSave = onSave,
                 saveAndExit = saveAndExit,
-                onExit = onExit
+                onExit = onExit,
+        onCubernai = onCubernai
             )
         },
         rightMenuTitle = {
@@ -287,6 +287,7 @@ private fun EditorMenuContent(
     onSave: () -> Unit,
     saveAndExit: () -> Unit,
     onExit: () -> Unit,
+    onCubernai: () -> Unit,
     modifier: Modifier = Modifier,
     color: Color = cardColor(false),
     contentColor: Color = onCardColor()
