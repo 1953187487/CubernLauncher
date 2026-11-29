@@ -71,6 +71,9 @@ object Cubernai {
     suspend fun translateModpack(text: String): Result<String> =
         chat("将以下 Minecraft 整合包文本翻译成中文，保留配置项名称，只返回译文：" + text, 1500)
 
+    /** 自由对话（用于键位助手多轮问答） */
+    suspend fun ask(prompt: String): Result<String> = chat(prompt, 1000)
+
     /** 通用翻译 */
     suspend fun translate(text: String): Result<String> = translateModDescription(text)
 }
