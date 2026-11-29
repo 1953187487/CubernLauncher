@@ -76,8 +76,7 @@ fun CubernaiDialog(onDismiss: () -> Unit) {
                         messages = messages + ("me" to q)
                         loading = true
                         kotlinx.coroutines.CoroutineScope(kotlinx.coroutines.Dispatchers.Main).launch {
-                            val prompt = if (currentKeys.isNotBlank()) "当前键位：" + currentKeys + "
-问题：" + q else q
+                            val prompt = if (currentKeys.isNotBlank()) "当前键位：" + currentKeys + "，问题：" + q else q
                             val r = withContext(Dispatchers.IO) { Cubernai.ask(prompt) }
                             messages = messages + ("ai" to r.getOrElse { "失败：" + it.message })
                             loading = false
